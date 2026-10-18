@@ -56,6 +56,7 @@ User-agent: HTTrack
 User-agent: HTTrack 3.0
 User-agent: Hunyuan
 User-agent: ICC-Crawler
+User-agent: ImageBot
 User-agent: imageSpider
 User-agent: IndeedJobBot
 User-agent: Kangaroo Bot

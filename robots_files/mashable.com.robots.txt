@@ -163,6 +163,8 @@ User-agent: YouBot
 User-agent: ZanistaBot
 Allow: /ad/tech/how-to-set-up-the-smartest-galaxy-ai-features-on-your-new-samsung-galaxy
 Allow: /ad/tech/how-the-samsung-galaxy-s26-ultra-turns-your-next-festival-into-content
+Allow: /ad/tech/msi-laptops-are-backpack-approved-for-gaming-ai-projects-and-bright-futures
+Allow: /ad/life/how-to-pick-the-right-wellness-gifts-for-everyone-on-your-holiday-list
 Disallow: /
 
 # END Ziff Managed/Shared content
