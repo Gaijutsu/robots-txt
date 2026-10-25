@@ -84,7 +84,9 @@ User-agent: Mediapartners-Google
 Allow: /
 Allow: /trivia/
 
-
+User-agent: meta-webindexer
+User-agent: meta-externalagent
+Disallow: /
 
 Sitemap: https://www.hindustantimes.com/sitemap/news.xml
 Sitemap: https://www.hindustantimes.com/sitemap/index.xml

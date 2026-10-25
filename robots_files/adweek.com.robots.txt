@@ -93,6 +93,12 @@ Disallow: /
 User-agent: Arquivo-web-crawler
 Disallow: /
 
+# AI Data Provider
+# https://knownagents.com/agents/artsdata-crawler
+
+User-agent: artsdata-crawler
+Disallow: /
+
 # Archiver
 # https://knownagents.com/agents/authory
 
@@ -369,6 +375,12 @@ Disallow: /
 User-agent: nyt_scraping
 Disallow: /
 
+# Archiver
+# https://knownagents.com/agents/oddlybot
+
+User-agent: OddlyBot
+Disallow: /
+
 # Scraper
 # https://knownagents.com/agents/offline-explorer
 
@@ -385,6 +397,12 @@ Disallow: /
 # https://knownagents.com/agents/potions
 
 User-agent: Potions
+Disallow: /
+
+# AI Data Provider
+# https://knownagents.com/agents/quartr-crawler
+
+User-agent: Quartr Crawler
 Disallow: /
 
 # AI Data Provider
