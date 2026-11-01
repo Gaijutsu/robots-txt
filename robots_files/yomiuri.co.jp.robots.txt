@@ -149,6 +149,11 @@ Allow: /kyoiku/support
 Allow: /adv/
 Allow: /sponsored/
 
+User-agent: meta-externalads
+Disallow: /
+Allow: /adv/
+Allow: /sponsored/
+
 User-agent: facebookcatalog
 Disallow: /
 Allow: /teen/
@@ -162,4 +167,5 @@ User-agent: *
 Disallow: /wp-admin/
 Disallow: /adv/*.swf$
 Disallow: /member/
+
 Sitemap: https://www.yomiuri.co.jp/sitemap.xml

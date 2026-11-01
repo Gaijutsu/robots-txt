@@ -10,11 +10,13 @@ Disallow: /*/search/results*
 Allow: /
 Allow: /.well-known/assetlinks.json
 Allow: /ads/
+Allow: /corporate/
 
 
 User-agent: Googlebot
 Disallow: /*klpuid=*
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: CCBot
 Disallow: /
@@ -22,66 +24,82 @@ Disallow: /
 User-agent: OAI-SearchBot
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: ChatGPT-User
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: GPTBot
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Google-Extended
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Google-CloudVertexBot
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: ICC-Crawler
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: anthropic-ai
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: ClaudeBot
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Claude-Web
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Claude-SearchBot
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Claude-User
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Applebot-Extended
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: cohere-ai
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Cohere-training-data-crawler
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: omgili
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: omgilibot
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: PerplexityBot
 Disallow: /
@@ -95,14 +113,17 @@ Disallow: /
 User-agent: FacebookBot
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Meta-ExternalAgent
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Meta-externalfetcher
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Bytespider
 Disallow: /
@@ -113,6 +134,7 @@ Disallow: /
 User-agent: AmazonBot
 Disallow: /
 Allow: /ads/
+Allow: /corporate/
 
 User-agent: Diffbot
 Disallow: /
