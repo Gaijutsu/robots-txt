@@ -165,6 +165,7 @@ Allow: /ad/tech/how-to-set-up-the-smartest-galaxy-ai-features-on-your-new-samsun
 Allow: /ad/tech/how-the-samsung-galaxy-s26-ultra-turns-your-next-festival-into-content
 Allow: /ad/tech/msi-laptops-are-backpack-approved-for-gaming-ai-projects-and-bright-futures
 Allow: /ad/life/how-to-pick-the-right-wellness-gifts-for-everyone-on-your-holiday-list
+Allow: /ad/life/what-to-wear-to-a-holiday-party-without-overthinking-it
 Disallow: /
 
 # END Ziff Managed/Shared content

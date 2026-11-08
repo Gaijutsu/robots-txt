@@ -21,6 +21,7 @@ User-agent: Amazonbot
 User-agent: ApifyBot
 User-agent: ApifyWebsiteContentCrawler
 User-agent: Applebot-Extended
+User-agent: artsdata-crawler
 User-agent: BeansLLM-CorpusBot
 User-agent: bedrockbot
 User-agent: BixelBot
@@ -43,6 +44,7 @@ User-agent: DeepSeekBot
 User-agent: DesearchBot
 User-agent: Diffbot
 User-agent: Doubaobot
+User-agent: ElevenlabsCrawler
 User-agent: ERNIEBot
 User-agent: ExaBot
 User-agent: FacebookBot
@@ -84,6 +86,7 @@ User-agent: omgili
 User-agent: OpenindexSpider
 User-agent: PanguBot
 User-agent: Potions
+User-agent: Quartr Crawler
 User-agent: Querit-SearchBot
 User-agent: QueritBot
 User-agent: QwenBot
@@ -121,6 +124,7 @@ User-agent: adidxbot
 User-agent: AdkernelTopicCrawler
 User-agent: admantx
 User-agent: AdmixerBot
+User-agent: AdpResearchBot
 User-agent: AdsBot-Google
 User-agent: AdsBot-Google-Mobile
 User-agent: AffsignalCrawler
@@ -155,6 +159,7 @@ User-agent: BrandVerity
 User-agent: BrightEdge Bot
 User-agent: BrightEdge Crawler
 User-agent: Buck
+User-agent: BuiltWith
 User-agent: CaliberBot
 User-agent: Caliperbot
 User-agent: CandidOrgWebCheck
@@ -214,6 +219,7 @@ User-agent: FDL Stats Bot
 User-agent: Fedicabot
 User-agent: FirmCredBot
 User-agent: FlowIQLabsBot
+User-agent: FlyingPress
 User-agent: ForestEngine
 User-agent: getdomaindata
 User-agent: GlobRadarBot
@@ -394,6 +400,7 @@ User-agent: SMTBot
 User-agent: Sottopop
 User-agent: SpamCipherBot
 User-agent: Speroll-AdsTxt-Crawler
+User-agent: SpyglassesBot
 User-agent: StatistikAustria
 User-agent: StatusNestBacklinkSpider
 User-agent: Storebot-Google
@@ -423,6 +430,7 @@ User-agent: UpContent-Test
 User-agent: Verity
 User-agent: virustotal
 User-agent: W3 Validator Services
+User-agent: WappalyzerBot
 User-agent: weborama-fetcher
 User-agent: webspidermount
 User-agent: WebTrackrCrawler
@@ -440,6 +448,7 @@ User-agent: Yext Inc
 User-agent: YextBot
 User-agent: Zoombot
 User-agent: ZoominfoBot
+User-agent: Zvelo
 Disallow: /search
 Disallow: /comments/
 Disallow: /_
