@@ -240,6 +240,7 @@ Allow: /paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/
 Allow: /paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/
 Allow: /paid-content/dji-osmo-pocket-4p-is-a-powerful-tool-for-independent-filmmakers/
 Allow: /paid-content/do-you-actually-need-a-separate-antivirus-vpn-and-scam-protection-mcafees-all-in-one-plans-have-you-covered/
+Allow: /paid-content/does-a-laptop-powered-by-snapdragon-really-last-all-week-what-to-expect-from-the-hp-omnibook-3/
 Allow: /paid-content/enjoy-unlimited-wi-fi-and-predictable-pricing-with-on-your-home-internet/
 Allow: /paid-content/from-tacos-to-tvs-doordash-delivers-your-game-day-essentials/
 Allow: /paid-content/galaxy-s26-camera-system-the-biggest-questions-answered-before-you-buy/
@@ -263,6 +264,7 @@ Allow: /paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/
 Allow: /paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/
 Allow: /paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/
 Allow: /paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/
+Allow: /paid-content/how-to-make-an-image-from-text-with-ai-in-2026-using-adobe-firefly/
 Allow: /paid-content/how-to-stream-pro-and-college-football-in-2026-with-directv-mysports-genre-pack/
 Allow: /paid-content/how-to-time-your-next-major-appliance-purchase-for-maximum-savings/
 Allow: /paid-content/how-to-try-out-ai-glasses-from-meta-at-your-local-best-buy/
@@ -274,6 +276,7 @@ Allow: /paid-content/is-fiber-to-the-home-ftth-actually-better-than-xfinity-here
 Allow: /paid-content/is-it-time-to-upgrade-your-iphone-with-t-mobiles-trade-in-offers-the-answer-is-yes/
 Allow: /paid-content/is-the-dell-xps-13-a-good-windows-alternative-to-a-macbook/
 Allow: /paid-content/is-wi-fi-7-worth-the-upgrade-heres-how-msis-roamii-mesh-systems-fit-in/
+Allow: /paid-content/is-your-browsers-built-in-password-manager-enough-roboform-gives-you-an-upgrade/
 Allow: /paid-content/life-changes-and-new-laws-can-affect-your-tax-refund-how-to-estimate/
 Allow: /paid-content/maximize-your-refund-with-h-r-blocks-smart-tax-tools/
 Allow: /paid-content/maximize-your-wireless-savings-with-the-t-mobile-visa-credit-card/
@@ -375,6 +378,7 @@ Allow: /paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone
 Allow: /paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/
 Allow: /paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/
 Allow: /paid-content/why-you-need-an-internet-provider-with-no-data-caps/
+Allow: /paid-content/will-my-apps-work-on-a-laptop-powered-by-snapdragon-a-plain-english-guide/
 Allow: /tech/mobile/apple-iphone-17-event-september-2025-what-to-expect/
 Allow: /tech/mobile/best-android-phone/
 Allow: /tech/mobile/best-cheap-phone/

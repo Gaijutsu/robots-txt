@@ -51,6 +51,18 @@ Disallow: /
 User-agent: AgentDataBot
 Disallow: /
 
+# AI Data Provider
+# https://knownagents.com/agents/amazon-bedrock-knowledgebase
+
+User-agent: amazon-bedrock-knowledgebase
+Disallow: /
+
+# AI Data Provider
+# https://knownagents.com/agents/amazon-quick
+
+User-agent: amazon-Quick
+Disallow: /
+
 # Undocumented AI Agent
 # https://knownagents.com/agents/anthropic-ai
 

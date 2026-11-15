@@ -67,7 +67,6 @@ User-agent: parselybot
 User-agent: peer39_crawler/1.0
 User-agent: pingdom
 User-agent: Pinterestbot
-User-agent: proximic
 User-agent: PubMatic Crawler Bot
 User-agent: SERankingBot
 User-agent: SimilarWebBot
@@ -180,6 +179,7 @@ Disallow: /
 User-agent: *
 Allow: /ads.txt
 Allow: /app-ads.txt
+Allow: /.well-known/adagents.json
 Disallow: /
 
 Sitemap: https://www.heraldsun.com.au/sitemap.xml
