@@ -17,6 +17,8 @@ User-agent: AdsTxtCrawler
 User-agent: AgentDataBot
 User-agent: AI2Bot
 User-agent: Ai2Bot-Dolma
+User-agent: amazon-bedrock-knowledgebase
+User-agent: amazon-Quick
 User-agent: Amazonbot
 User-agent: ApifyBot
 User-agent: ApifyWebsiteContentCrawler
@@ -51,6 +53,8 @@ User-agent: FacebookBot
 User-agent: FirecrawlAgent
 User-agent: Google-Extended
 User-agent: GoogleOther
+User-agent: GoogleOther-Image
+User-agent: GoogleOther-Video
 User-agent: GPTBot
 User-agent: HelloworkJobPostingBot
 User-agent: HenkBot
@@ -73,6 +77,7 @@ User-agent: meta-externalagent
 User-agent: MetaInspector
 User-agent: MetaJobBot
 User-agent: micro-crawl
+User-agent: MistralAI-Training
 User-agent: MistralBot
 User-agent: MoonshotBot
 User-agent: MoonSpider
@@ -91,7 +96,7 @@ User-agent: Querit-SearchBot
 User-agent: QueritBot
 User-agent: QwenBot
 User-agent: recraft-image-dataset
-User-agent: ReflectionBot
+User-agent: Reflectionbot
 User-agent: SalamandraVLM
 User-agent: SBIntuitionsBot
 User-agent: Scrapy
@@ -183,7 +188,7 @@ User-agent: cludo.com
 User-agent: Cocolyzebot
 User-agent: cognitiveSEO Crawler
 User-agent: CompanyMapBot
-User-agent: contentking
+User-agent: ContentKing
 User-agent: ContextualBot
 User-agent: ContextWebCom-AdsTxt
 User-agent: contxbot
@@ -214,7 +219,7 @@ User-agent: ev-crawler
 User-agent: EzLynx
 User-agent: EzoicBot
 User-agent: EzoicBot-Nicheiq
-User-agent: factset_spyderbot
+User-agent: Factset_spyderbot
 User-agent: FDL Stats Bot
 User-agent: Fedicabot
 User-agent: FirmCredBot
@@ -353,7 +358,7 @@ User-agent: RSiteAuditor
 User-agent: RyteBot
 User-agent: SalesViewerBot
 User-agent: ScalinthBot
-User-agent: scoop.it
+User-agent: Scoop.it
 User-agent: Scope3
 User-agent: scraping@nytimes.com
 User-agent: Screaming Frog SEO Spider
