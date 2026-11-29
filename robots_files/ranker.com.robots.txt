@@ -14,6 +14,10 @@
 # Contact https://business.ranker.com/contact for assistance.
 
 
+# LICENSE: Really Simple Licensing (RSL) terms, for every crawler (https://rslstandard.org/rsl).
+License: https://www.ranker.com/rsl.xml
+
+
 # (A) ALLOW: SOCIAL PREVIEWS & SEARCH AI (RAG / Citations)
 # We allow these for real-time user-requested citations and link previews.
 User-agent: Applebot

@@ -85,6 +85,9 @@ User-agent: RyteBot
 User-agent: SocialFlow
 User-agent: Taboolabot
 User-agent: telegrambot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: OAI-SearchBot
 Disallow:
 
 # Web search engines

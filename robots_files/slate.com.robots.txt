@@ -97,6 +97,7 @@ User-agent: QueritBot
 User-agent: QwenBot
 User-agent: recraft-image-dataset
 User-agent: Reflectionbot
+User-agent: RiverBot
 User-agent: SalamandraVLM
 User-agent: SBIntuitionsBot
 User-agent: Scrapy
@@ -104,6 +105,7 @@ User-agent: ScryBot
 User-agent: ServerHunterSpider
 User-agent: ShapBot
 User-agent: SofyaBot
+User-agent: SperidLabsResearchCrawler
 User-agent: Spider
 User-agent: StatsDroneBot
 User-agent: TalarionFrontierCrawler
