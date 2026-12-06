@@ -30,6 +30,9 @@ User-agent: Baiduspider
 # https://darkvisitors.com/agents/baiduspider
 Disallow: /
 
+User-agent: PerplexityBot
+Disallow: /
+
 
 # START KNOWN AGENTS BLOCK
 # ---------------------------

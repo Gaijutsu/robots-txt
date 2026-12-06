@@ -73,6 +73,7 @@ User-agent: Diffbot
 User-agent: DuckAssistBot
 User-agent: ERNIEBot
 User-agent: ExaSearchBot
+User-agent: ExaUser
 User-agent: FacebookBot
 User-agent: FirecrawlAgent
 User-agent: FriendlyCrawler

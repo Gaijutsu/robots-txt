@@ -262,9 +262,11 @@ Allow: /paid-content/how-h-r-block-simplifies-taxes-for-first-time-filers/
 Allow: /paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/
 Allow: /paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/
 Allow: /paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/
+Allow: /paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/
 Allow: /paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/
 Allow: /paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/
 Allow: /paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/
+Allow: /paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/
 Allow: /paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/
 Allow: /paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/
 Allow: /paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/
