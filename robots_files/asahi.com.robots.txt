@@ -11,12 +11,14 @@ Allow: /
 Allow: /.well-known/assetlinks.json
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 
 User-agent: Googlebot
 Disallow: /*klpuid=*
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: CCBot
 Disallow: /
@@ -25,81 +27,97 @@ User-agent: OAI-SearchBot
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: ChatGPT-User
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: GPTBot
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Google-Extended
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Google-CloudVertexBot
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: ICC-Crawler
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: anthropic-ai
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: ClaudeBot
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Claude-Web
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Claude-SearchBot
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Claude-User
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Applebot-Extended
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: cohere-ai
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Cohere-training-data-crawler
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: omgili
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: omgilibot
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: PerplexityBot
 Disallow: /
@@ -114,16 +132,19 @@ User-agent: FacebookBot
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Meta-ExternalAgent
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Meta-externalfetcher
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Bytespider
 Disallow: /
@@ -135,6 +156,7 @@ User-agent: AmazonBot
 Disallow: /
 Allow: /ads/
 Allow: /corporate/
+Allow: /thinkcampus/pr_*
 
 User-agent: Diffbot
 Disallow: /

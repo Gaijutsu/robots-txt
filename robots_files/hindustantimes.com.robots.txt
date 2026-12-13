@@ -35,7 +35,8 @@ Disallow: /trivia/*
 Disallow: /author/*/page-*
 Disallow: /topic/*/page-*
 Disallow: /feed-elections/*
-
+Disallow: /games/quiz/*
+Disallow: /ht-img/video/*.ts$
 
 User-agent: Googlebot-News
 Allow: /
@@ -72,6 +73,8 @@ Disallow: /trivia/*
 Disallow: /author/*/page-*
 Disallow: /topic/*/page-*
 Disallow: /feed-elections/*
+Disallow: /games/quiz/*
+Disallow: /ht-img/video/*.ts$
 
 
 User-agent: facebookexternalhit

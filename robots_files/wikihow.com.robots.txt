@@ -35,6 +35,9 @@ Disallow: /
 User-agent: anthropic-ai
 Disallow: /
 
+User-agent: Applebot
+Disallow: /
+
 User-agent: archive.org
 Disallow: /api.php
 Disallow: /index.php
@@ -77,6 +80,9 @@ User-agent: Download Ninja
 Disallow: /
 
 User-agent: DuckAssistBot
+Disallow: /
+
+User-agent: exasearchbot
 Disallow: /
 
 User-agent: FacebookBot
