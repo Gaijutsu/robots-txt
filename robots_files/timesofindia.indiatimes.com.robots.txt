@@ -171,6 +171,7 @@ Disallow: /ext_*
 Disallow: /*_rsc=
 Disallow: /meta.json
 Disallow: */lottery/*
+Disallow: */games/mind-games/*
 
 User-agent: Googlebot-News
 Allow: /
@@ -341,6 +342,7 @@ Disallow: /ext_*
 Disallow: /*_rsc=
 Disallow: /meta.json
 Disallow: */lottery/*
+Disallow: */games/mind-games/*
 
 User-agent: AdsBot-Google
 Allow: /trivia/

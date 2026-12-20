@@ -1,3 +1,5 @@
+# All rights reserved (including uses for text and data mining pursuant to Section 44b of the German Copyright Act (UrhG))
+
 License: https://www.bild.de/rsl.xml
 
 User-agent: AhrefsBot
@@ -18,7 +20,8 @@ User-agent: Awario
 User-agent: Baiduspider
 User-agent: bedrockbot
 User-agent: BLEXBot
-User-agent: Brightbot 1.0
+User-agent: Bravebot
+User-agent: Brightbot
 User-agent: Bytespider
 User-agent: CCBot
 User-agent: cohere-ai
@@ -29,6 +32,7 @@ User-agent: DataForSeoBot
 User-agent: Datenbank Crawler
 User-agent: Devin
 User-agent: Diffbot
+User-agent: Diffbot-User
 User-agent: dotbot
 User-agent: DuckAssistBot
 User-agent: Echobot Bot
@@ -40,6 +44,7 @@ User-agent: ExaUser
 User-agent: ExaUser-Images
 User-agent: Factset_spyderbot
 User-agent: FirecrawlAgent
+User-agent: FirecrawlLocal
 User-agent: Flamingo_SearchEngine
 User-agent: FriendlyCrawler
 User-agent: ia_archiver
@@ -78,6 +83,7 @@ User-agent: SemrushBot-OCOB
 User-agent: SemrushBot-SA
 User-agent: SemrushBot-SWA
 User-agent: sentibot
+User-agent: serpapi
 User-agent: ShapBot
 User-agent: Shap-User
 User-agent: Sidetrade indexer bot
@@ -92,6 +98,7 @@ User-agent: TurnitinBot
 User-agent: VelenPublicWebCrawler
 User-agent: WARDBot
 User-agent: Webzio-Extended
+User-agent: Webzio
 User-agent: wpbot
 User-agent: YandexAdditional
 User-agent: YandexAdditionalBot

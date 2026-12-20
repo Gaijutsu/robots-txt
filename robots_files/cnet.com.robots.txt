@@ -385,8 +385,10 @@ Allow: /paid-content/the-nordictrack-treadmill-you-actually-need-for-the-12-3-30
 Allow: /paid-content/upgrade-your-home-on-a-budget-with-these-summer-appliance-rollbacks-from-walmart/
 Allow: /paid-content/upgrade-your-summer-content-with-a-portable-digital-camera/
 Allow: /paid-content/what-americans-pay-for-internet-in-2026-and-how-xfinity-helps-you-save/
+Allow: /paid-content/what-an-iphone-18-pro-costs-on-verizon-simplicity-and-what-every-line-includes/
 Allow: /paid-content/what-is-a-wearable-exoskeleton-and-who-actually-needs-one/
 Allow: /paid-content/what-is-an-all-in-one-printer-and-do-you-need-one/
+Allow: /paid-content/what-is-xfinity-mobile-plans-network-benefits-and-how-to-switch/
 Allow: /paid-content/whats-a-good-casetify-case-for-my-next-iphone-a-complete-guide-to-practical-protection/
 Allow: /paid-content/when-can-kids-get-a-debit-card-heres-how-cash-app-handles-every-age/
 Allow: /paid-content/where-should-you-print-holiday-cards-this-year-what-to-know-about-timing-paper-and-pickup/

@@ -365,6 +365,8 @@ Sitemap: https://www.ign.com/rss/sitemap-authors.xml
 Sitemap: https://www.ign.com/rss/sitemap-objects.xml
 Sitemap: https://www.ign.com/rss/sitemap-videos.xml
 Sitemap: https://www.ign.com/rss/sitemap-wikis.xml
+Sitemap: https://www.ign.com/rss/sitemap-pokemon-tools.xml
+Sitemap: https://www.ign.com/rss/sitemap-franchise-hubs.xml
 Sitemap: https://www.ign.com/rss/news/sitemap
 Sitemap: https://www.ign.com/rss/videos/sitemap-index-recently-updated
 Sitemap: https://www.ign.com/rss/wikis/sitemap-maps
